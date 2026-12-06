@@ -6,7 +6,7 @@ Independent Researcher, Östersund, Sweden
 editor@airr.science
 6 December 2026
 AIRR Record ARR-2026-37B8R0QTA894GTFF (v2) · Artifacts:
-https://github.com/lluiseriksson/five-level-inverse-commutator-cost-v2 (v1.0.0)
+https://github.com/lluiseriksson/five-level-inverse-commutator-cost-v2 (v1.0.1)
 Abstract
 For a prescribed traceless Hermitian five-level target F ∈M5(C), we determine in closed
 form the least product of Hilbert–Schmidt norms of Hermitian factors generating F:
@@ -753,7 +753,7 @@ and form an equilateral triangle with ∥x1∥HS = ∥x2∥HS = ∥x3∥HS = α
 8 Formal verification, zero-float audit, and numerical validation
 Allscripts, formalproofs, testsuites, datareports, andfiguregeneratorsareopenlyreleasedunder
 the MIT license at https://github.com/lluiseriksson/five-level-inverse-commutator-
-cost-v2 (tag v1.0.0). Verification is organized into three strictly separated layers.
+cost-v2 (tag v1.0.1). Verification is organized into three strictly separated layers.
 8.1 Standalone zero-Mathlib Lean 4.36.0 formalization
 The file lean/FiveLevelInverseCommutatorV2.lean (audited by lean/AuditAxioms.lean)
 compiles cleanly under lean -DwarningAsError=true using Lean 4.36.0 with zero Mathlib,
@@ -866,7 +866,7 @@ Rank-4 outer (C1, ρC1)
 Non-Lidskii (C3, ρC3)
 Lidskii rank-3 inner
 0 2 4 6 8
-Relative Weyl+Lidskii deficit 100 ⋅ (κ5 − κWL 5 )/κ5 (\%)
+Relative Weyl+Lidskii deficit 100 ⋅ (κ5 − κWL 5 )/κ5 (%)
 0
 20
 40
@@ -916,9 +916,11 @@ and its Applications, 429(8–9):1864–1885, 2008.
 Linear Algebra and its Applications, 432(1):292–306, 2010.
 [6] L. Eriksson. The exact four-level inverse commutator cost: Horn–Littlewood–Richardson
 facets, rank transitions, dimension-five non-Lidskii obstruction, and sharp loop synthesis.
-AIRR Record ARR-2026-3M1EEG1T689ADSMW (v2), 2026.
-[7] L. Eriksson. Sharp costs and exact semigroups from forgotten quantum order. AIRR
-Record ARR-2026-1PT4297HNX9T4RBD, 2026.
+AIRR Record ARR-2026-3M1EEG1T689ADSMW (v2), https://airr.science/papers/ARR-
+2026-3M1EEG1T689ADSMW/, 2026.
+[7] L. Eriksson. Sharp costs and exact semigroups from forgotten quantum order.
+AIRR Record ARR-2026-1PT4297HNX9T4RBD, https://airr.science/papers/ARR-2026-
+1PT4297HNX9T4RBD/, 2026.
 [8] P. Fan and C.-K. Fong. Which operators are the self-commutators of compact operators?
 Proceedings of the American Mathematical Society, 80(1):58–60, 1980.
 [9] W. Fulton. Eigenvalues, invariant factors, highest weights, and Schubert calculus. Bulletin
@@ -932,12 +934,12 @@ theorem for zero trace matrices. Proceedings of the National Academy of Sciences
 United States of America, 110(48):19251–19255, 2013.
 [13] A. A. Klyachko. Stable bundles, representation theory and Hermitian operators. Selecta
 Mathematica (N.S.), 4(3):419–445, 1998.
-[14] A. Knutson and T. Tao. The honeycomb model of GLn(C) tensor products I: proof of the
-saturation conjecture. Journal of the American Mathematical Society, 12(4):1055–1090,
-1999.
 15
 
 --- Page 16 ---
+[14] A. Knutson and T. Tao. The honeycomb model of GLn(C) tensor products I: proof of the
+saturation conjecture. Journal of the American Mathematical Society, 12(4):1055–1090,
+1999.
 [15] A. Knutson, T. Tao, and C. Woodward. The honeycomb model of GLn(C) tensor products
 II: puzzles determine facets of the Littlewood–Richardson cone. Journal of the American
 Mathematical Society, 17(1):19–48, 2004.

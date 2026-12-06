@@ -2,7 +2,7 @@
 
 **Author:** Lluis Eriksson (Independent Researcher, Östersund, Sweden — `editor@airr.science`)  
 **AIRR Record:** `ARR-2026-37B8R0QTA894GTFF` (v2) — https://airr.science/papers/ARR-2026-37B8R0QTA894GTFF/  
-**Code & Verification:** https://github.com/lluiseriksson/five-level-inverse-commutator-cost-v2 (`v1.0.0`)
+**Code & Verification:** https://github.com/lluiseriksson/five-level-inverse-commutator-cost-v2 (`v1.0.1`)
 
 ## Abstract
 

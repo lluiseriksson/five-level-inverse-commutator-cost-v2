@@ -227,7 +227,7 @@ def main() -> int:
     ax = axes[1]
     pct_gap = 100.0 * rel_wl_gap[c3_mask]
     ax.hist(pct_gap, bins=28, color="#b22222", alpha=0.82, edgecolor="white", lw=0.4)
-    ax.set_xlabel(r"Relative Weyl+Lidskii deficit $100\cdot(\kappa_5 - \kappa_5^{\mathrm{WL}})/\kappa_5$ (\%)")
+    ax.set_xlabel(r"Relative Weyl+Lidskii deficit $100\cdot(\kappa_5 - \kappa_5^{\mathrm{WL}})/\kappa_5$ (%)")
     ax.set_ylabel("Count in $C_3 \\cup \\rho C_3$")
     ax.set_title(f"(b) Non-Lidskii deficit: {summary['wl_gap_count']}/{summary['c3_pair_total_count']} in $C_3\\cup\\rho C_3$, 0 outside")
     ax.grid(alpha=0.22, lw=0.6)

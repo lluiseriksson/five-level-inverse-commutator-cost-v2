@@ -14,7 +14,7 @@ identifiers:
 repository-code: "https://github.com/lluiseriksson/five-level-inverse-commutator-cost-v2"
 url: "https://airr.science/papers/ARR-2026-37B8R0QTA894GTFF/"
 license: "MIT"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-06"
 keywords:
   - "Mathematical Physics"
