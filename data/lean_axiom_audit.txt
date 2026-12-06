@@ -1,0 +1,39 @@
+'FiveLevelInverseCommutatorV2.partialSum_nonneg_of_antitone_traceless' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiveLevelInverseCommutatorV2.weighted_shift_telescoping' depends on axioms: [propext, Quot.sound]
+'FiveLevelInverseCommutatorV2.d3_closed_formula_and_tax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveLevelInverseCommutatorV2.hornTriplesD5_counts_by_r' depends on axioms: [propext]
+'FiveLevelInverseCommutatorV2.hornTriplesD5_count' depends on axioms: [propext]
+'FiveLevelInverseCommutatorV2.lidskiiTriplesD5_count' depends on axioms: [propext]
+'FiveLevelInverseCommutatorV2.weylLidskiiTriplesD5_count' depends on axioms: [propext]
+'FiveLevelInverseCommutatorV2.table3_triples_membership_and_non_lidskii' depends on axioms: [propext]
+'FiveLevelInverseCommutatorV2.reflectTriple5_preserves_horn' depends on axioms: [propext]
+'FiveLevelInverseCommutatorV2.reflectTriple5_residual_identity_all_142' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiveLevelInverseCommutatorV2.d5_table3_dual_identities_6' depends on axioms: [propext, Quot.sound]
+'FiveLevelInverseCommutatorV2.d5_table3_dual_identities_reflected_6' depends on axioms: [propext, Quot.sound]
+'FiveLevelInverseCommutatorV2.d5_table3_reflected_triples_in_horn' depends on axioms: [propext]
+'FiveLevelInverseCommutatorV2.d5_twelve_facets_strictly_exposed' does not depend on any axioms
+'FiveLevelInverseCommutatorV2.d5_cost_identities_all_6' depends on axioms: [propext, Quot.sound]
+'FiveLevelInverseCommutatorV2.d5_dominance_cone_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveLevelInverseCommutatorV2.d5_corrected_eq14_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveLevelInverseCommutatorV2.all_852_horn_farkas_multipliers_nonneg' depends on axioms: [propext]
+'FiveLevelInverseCommutatorV2.d5_corrected_eq14_forward_all_852' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiveLevelInverseCommutatorV2.d5_eq14_counterexamples_without_g_nonneg' depends on axioms: [propext]
+'FiveLevelInverseCommutatorV2.d5_extreme_ray_9_matrix_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveLevelInverseCommutatorV2.d5_extreme_rays_1_to_8_matrices_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiveLevelInverseCommutatorV2.d5_optimal_rank_equals_max_inertia' depends on axioms: [propext, Quot.sound]
+'FiveLevelInverseCommutatorV2.d5_tax_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveLevelInverseCommutatorV2.d5_tax_balanced_inertia_subbound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiveLevelInverseCommutatorV2.d5_tax_lower_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveLevelInverseCommutatorV2.d5_tax_upper_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveLevelInverseCommutatorV2.d5_wl_obstruction_witnesses' depends on axioms: [propext]
+'FiveLevelInverseCommutatorV2.three_kick_equilateral_constants' does not depend on any axioms

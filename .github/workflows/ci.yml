@@ -1,0 +1,43 @@
+name: Verify Lean 4 and Zero-Float SymPy Suite
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  lean4:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean 4.36.0 via elan
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build and Audit Lean 4 Formalization
+        run: |
+          lean --version
+          lean -DwarningAsError=true -o lean/FiveLevelInverseCommutatorV2.olean lean/FiveLevelInverseCommutatorV2.lean
+          LEAN_PATH=lean lean -DwarningAsError=true lean/AuditAxioms.lean > axiom_audit.txt
+          cat axiom_audit.txt
+          if grep -E "sorryAx|Lean\.ofReduceBool|Lean\.trustCompiler" axiom_audit.txt; then
+            echo "Forbidden axiom detected!" >&2
+            exit 1
+          fi
+
+  python-exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install sympy pytest scipy numpy matplotlib
+      - name: Zero-float AST audit and exact symbolic verification
+        run: |
+          python src/python/ast_zero_float_audit.py
+          python src/python/verify_five_level_v2.py
+          pytest -W error -v

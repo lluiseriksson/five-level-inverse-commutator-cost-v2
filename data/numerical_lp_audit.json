@@ -1,0 +1,28 @@
+{
+  "seed": 20260811,
+  "n_samples": 4096,
+  "max_formula_lp_abs_err": 1.3322676295501878e-15,
+  "max_primal_horn_violation": 8.881784197001252e-16,
+  "min_sampled_tax": 1.008019680929144,
+  "max_sampled_tax": 2.4994619008369887,
+  "chamber_counts": [
+    363,
+    378,
+    342,
+    270,
+    319,
+    331,
+    364,
+    444,
+    352,
+    280,
+    311,
+    342
+  ],
+  "wl_gap_count": 693,
+  "wl_gap_fraction": 0.169189453125,
+  "wl_gap_in_C3_pair_count": 693,
+  "c3_pair_total_count": 694,
+  "wl_gap_outside_C3_pair": 0,
+  "max_wl_relative_gap": 0.08819987949754388
+}
