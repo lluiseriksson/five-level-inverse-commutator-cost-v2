@@ -40,7 +40,7 @@
 
 \date{6 December 2026\\
 \vspace{0.35em}
-\small AIRR Record \texttt{ARR-2026-37B8R0QTA894GTFF} (v2) $\;\cdot\;$ Artifacts: \url{https://github.com/lluiseriksson/five-level-inverse-commutator-cost-v2} (\texttt{v1.0.1})}
+\small AIRR Record \texttt{ARR-2026-37B8R0QTA894GTFF} (v2) $\;\cdot\;$ Artifacts: \url{https://github.com/lluiseriksson/five-level-inverse-commutator-cost-v2} (\texttt{v1.0.2})}
 
 \begin{document}
 \maketitle
@@ -227,7 +227,7 @@ Table~\ref{tab:facets} translates $q_1,\dots,q_6$ into eigenvalue coordinates an
 $r$ & $q_r \cdot g$ (eigenvalue form) & Interior witness $g$ & $5(q_r \cdot g)$ vs.\ next best \\
 \midrule
 1 & $2\lambda_1 - 2\lambda_2 - \lambda_3 + \lambda_5$ & $(7,1,1,1)$ & $60 > 58$ \\
-2 & $\lambda_1 - \lambda_3 - \lambda_4$ & $(2,1,1,1)$ & $21 > 20$ \\
+2 & $\lambda_1 - \lambda_3 - \lambda_4$ & $(2,1,1,1)$ & $21 > 19$ \\
 3 & $\lambda_2 - 2\lambda_3 - \lambda_4$ & $(1,7,1,1)$ & $64 > 63$ \\
 4 & $2\lambda_1 - \lambda_3 + \lambda_5$ & $(4,1,1,1)$ & $34 > 33$ \\
 5 & $\lambda_1 + \lambda_2 - \lambda_3$ & $(1,2,1,1)$ & $23 > 22$ \\
@@ -478,7 +478,7 @@ In particular, on the interiors of the two outer chambers $C_1$ and $\rho C_1$ (
 \end{proposition}
 
 \begin{proof}
-If $\rank C = r$, then both $CC^*$ and $C^*C$ are positive semidefinite of rank $r$. By Cauchy interlacing (or Sylvester's law of inertia), $2F = CC^* - C^*C$ can have at most $r$ strictly positive and at most $r$ strictly negative eigenvalues, so $\rank C \ge \max\{n_+(F), n_-(F)\}$ for every feasible $C$.
+If $\rank C = r$, then $\dim \ker(C^*) = 5 - r$ and for every $v \in \ker(C^*)$ one has $\langle v, 2Fv \rangle = -\|Cv\|^2 \le 0$; by the Courant--Fischer min-max theorem (equivalently, Weyl monotonicity for $2F = CC^* - C^*C$), $F$ has at most $r$ strictly positive eigenvalues, so $n_+(F) \le r$. Applying the same argument on $\ker(C)$ (where $\langle v, 2Fv \rangle = \|C^*v\|^2 \ge 0$) gives $n_-(F) \le r$. Hence $\rank C \ge \max\{n_+(F), n_-(F)\}$ for every feasible $C$. Moreover, by the proof of Theorem~\ref{thm:horn-lp}, any optimal factor $C$ satisfies $\tilde p_5 = 0$ (otherwise shifting $CC^*$ and $C^*C$ by $-\tilde p_5 I_5$ strictly lowers $\|C\|_{\HS}^2$), so $\rank C \le 4$; consequently, on $\mathrm{int}(C_1)$ and $\mathrm{int}(\rho C_1)$ where $\max\{n_+, n_-\} = 4$, every optimal factor has rank exactly four.
 
 We show that the optimal singular spectrum $p = P_r g$ from~\eqref{eq:M-mats} has exactly $\max\{n_+(F), n_-(F)\}$ strictly positive entries for every nonzero $g \in C_r$ ($r = 1,\dots,6$). Reflection $F \mapsto -F$ swaps $(n_+, n_-)$ and preserves the number of positive entries of $p$, covering $\rho C_1,\dots,\rho C_6$, while Horn reconstruction preserves $\rank C = \rank(CC^*)$.
 
@@ -591,7 +591,7 @@ For every traceless Hermitian $F \in M_5(\mathbb{C})$, among all balanced three-
 \end{corollary}
 
 \begin{proof}
-If $F = 0$, taking $x_1 = x_2 = x_3 = 0$ attains $S_2^2 = 0 = 12\sqrt{3}\,\kappa_5(0)$. Assume $F \ne 0$. The traceless Hermitian sides $x_1, x_2, x_3$ form a triangle in the real Hilbert space $\mathfrak{su}(5)_h := \{X \in M_5(\mathbb{C}) : X = X^*,\; \Tr X = 0\}$ equipped with the Hilbert--Schmidt inner product $\langle X, Y \rangle = \Tr(XY)$. Its Euclidean area is $\Delta = \frac{1}{2}\sqrt{\|x_1\|_{\HS}^2 \|x_2\|_{\HS}^2 - \langle x_1, x_2 \rangle^2}$. Letting $x_2^\perp := x_2 - \frac{\langle x_1, x_2 \rangle}{\|x_1\|_{\HS}^2} x_1$, we have $-i[x_1, -\frac{1}{2}x_2^\perp] = \frac{i}{2}[x_1, x_2] = F$, so $\kappa_5(F) \le \|x_1\|_{\HS} \|\frac{1}{2} x_2^\perp\|_{\HS} = \Delta$. By the sharp Euclidean isoperimetric inequality for triangles, $S_2^2 \ge 12\sqrt{3}\,\Delta \ge 12\sqrt{3}\,\kappa_5(F)$.
+If $F = 0$, taking $x_1 = x_2 = x_3 = 0$ attains $S_2^2 = 0 = 12\sqrt{3}\,\kappa_5(0)$. Assume $F \ne 0$. The traceless Hermitian sides $x_1, x_2, x_3$ form a triangle in the real Hilbert space $\mathfrak{su}(5)_h := \{X \in M_5(\mathbb{C}) : X = X^*,\; \Tr X = 0\}$ equipped with the Hilbert--Schmidt inner product $\langle X, Y \rangle = \Tr(XY)$. Its Euclidean area is $\Delta = \frac{1}{2}\sqrt{\|x_1\|_{\HS}^2 \|x_2\|_{\HS}^2 - \langle x_1, x_2 \rangle^2}$. Since $F = \frac{i}{2}[x_1, x_2] \ne 0$, we have $x_1 \ne 0$; letting $x_2^\perp := x_2 - \frac{\langle x_1, x_2 \rangle}{\|x_1\|_{\HS}^2} x_1$, we have $-i[x_1, -\frac{1}{2}x_2^\perp] = \frac{i}{2}[x_1, x_2] = F$, so $\kappa_5(F) \le \|x_1\|_{\HS} \|\frac{1}{2} x_2^\perp\|_{\HS} = \Delta$. By the sharp Euclidean isoperimetric inequality for triangles, $S_2^2 \ge 12\sqrt{3}\,\Delta \ge 12\sqrt{3}\,\kappa_5(F)$.
 
 Conversely, let $(A,B)$ be an optimal Hermitian pair attaining $\kappa_5(F) = \|A\|_{\HS}\|B\|_{\HS}$ with $-i[A,B] = F$ (Lemma~\ref{lem:balanced}). First project both factors to their traceless parts $A_0 := A - (\Tr A / 5) I_5$ and $B_0 := B - (\Tr B / 5) I_5$. This preserves $-i[A_0, B_0] = -i[A,B] = F$ while $\|A_0\|_{\HS} \le \|A\|_{\HS}$ and $\|B_0\|_{\HS} \le \|B\|_{\HS}$ (hence by optimality $\|A_0\|_{\HS}\|B_0\|_{\HS} = \kappa_5(F) > 0$). Next remove the component of $B_0$ parallel to $A_0$, setting $\tilde B_0 := B_0 - \frac{\langle A_0, B_0 \rangle}{\|A_0\|_{\HS}^2} A_0$, which remains traceless Hermitian with $-i[A_0, \tilde B_0] = F$ and $\|\tilde B_0\|_{\HS} \le \|B_0\|_{\HS}$, so $\langle A_0, \tilde B_0 \rangle = 0$ and $\|A_0\|_{\HS}\|\tilde B_0\|_{\HS} = \kappa_5(F)$. Rescaling $(A_0, \tilde B_0) \mapsto (s A_0, s^{-1}\tilde B_0)$ so that $\|A_0\|_{\HS} = \|\tilde B_0\|_{\HS} = \sqrt{\kappa_5(F)}$ and putting $\alpha := 2/3^{1/4}$ (so $\alpha^2 = 4/\sqrt{3}$), define
 \[
@@ -608,7 +608,7 @@ and form an equilateral triangle with $\|x_1\|_{\HS} = \|x_2\|_{\HS} = \|x_3\|_{
 
 \section{Formal verification, zero-float audit, and numerical validation}
 
-All scripts, formal proofs, test suites, data reports, and figure generators are openly released under the MIT license at \url{https://github.com/lluiseriksson/five-level-inverse-commutator-cost-v2} (tag \texttt{v1.0.1}). Verification is organized into three strictly separated layers.
+All scripts, formal proofs, test suites, data reports, and figure generators are openly released under the MIT license at \url{https://github.com/lluiseriksson/five-level-inverse-commutator-cost-v2} (tag \texttt{v1.0.2}). Verification is organized into three strictly separated layers.
 
 \subsection{Standalone zero-Mathlib Lean~4.36.0 formalization}
 
@@ -621,7 +621,7 @@ The file \texttt{lean/FiveLevelInverseCommutatorV2.lean} (audited by \texttt{lea
 \item Cleared-denominator integer verification of all nine explicit extreme-ray $5\times 5$ matrices in Table~\ref{tab:extreme-rays} (including exact commutator and characteristic polynomials of $5 C_9 C_9^*$ and $5 C_9^* C_9$).
 \item The boundary-complete optimal-rank law (Proposition~\ref{prop:rank}), the sharp tax interval $[1, 5/2]$, balanced-inertia ceiling $2$, both exact equality characterizations (Theorem~\ref{thm:tax}), both Weyl+Lidskii strict obstruction witnesses in $C_3$ (Proposition~\ref{prop:wl-localization}), and the balanced three-kick equilateral constant $(12\sqrt{3})^2 = 432$ (Corollary~\ref{cor:loop}).
 \end{itemize}
-Ambient analytic results (Hermitian diagonalization, finite-dimensional compactness, Horn--Klyachko--Knutson--Tao saturation for interior spectra, Cauchy interlacing, and Euclidean triangular isoperimetry) are proved analytically or cited in Sections~2--7.
+Ambient analytic results (Hermitian diagonalization, finite-dimensional compactness, Horn--Klyachko--Knutson--Tao saturation for general spectra beyond the nine explicit extreme rays, Courant--Fischer min-max / Weyl monotonicity, and Euclidean triangular isoperimetry) are proved analytically or cited in Sections~2--7.
 
 \subsection{AST-audited zero-float SymPy verifier}
 
@@ -637,7 +637,7 @@ Strictly separated from the zero-float proof path, \texttt{src/python/generate\_
 \begin{itemize}
 \item Maximum formula-versus-LP discrepancy: $1.33 \times 10^{-15}$; maximum primal Horn violation of $p = P_r g$: $8.88 \times 10^{-16}$.
 \item All twelve chambers are densely populated (counts 363, 378, 342, 270, 319, 331, 364, 444, 352, 280, 311, 342 across $C_1,\dots,C_6,\rho C_1,\dots,\rho C_6$), and every sampled tax ratio lies strictly inside $[1.0080, 2.4995] \subset [1, 5/2]$.
-\item Consistent with Proposition~\ref{prop:wl-localization}, $693$ of the $694$ sampled spectra inside $C_3 \cup \rho C_3$ ($99.86\%$) exhibit a strict Weyl+Lidskii deficit (up to $8.82\%$), while $0$ of the $3402$ sampled spectra outside $C_3 \cup \rho C_3$ show any deficit.
+\item Consistent with Proposition~\ref{prop:wl-localization}, $693$ of the $694$ sampled spectra inside $C_3 \cup \rho C_3$ ($99.86\%$) exhibit a strict Weyl+Lidskii deficit exceeding $10^{-9}$ (up to $8.82\%$, with the single remaining draw lying close to the zero-deficit boundary face), while $0$ of the $3402$ sampled spectra outside $C_3 \cup \rho C_3$ show any deficit.
 \end{itemize}
 
 \begin{figure}[ht]

@@ -1,8 +1,8 @@
 # Verification Report — `ARR-2026-37B8R0QTA894GTFF` (v2)
 
-- **Repository:** <https://github.com/lluiseriksson/five-level-inverse-commutator-cost-v2> (tag `v1.0.1`)
+- **Repository:** <https://github.com/lluiseriksson/five-level-inverse-commutator-cost-v2> (tag `v1.0.2`)
 - **Canonical AIRR Record:** <https://airr.science/papers/ARR-2026-37B8R0QTA894GTFF/> (v2)
-- **Canonical PDF:** `paper.pdf` (SHA-256: `fb7cbba73ab422e86e4088417a76839d01f044cbc9764efec609b888126d77a4`, 16 pages, 642037 bytes)
+- **Canonical PDF:** `paper.pdf` (SHA-256: `e9afc856dd6e2dd10b714c5eb3edfeec338d3782f4e99a34ccd0892364e439d5`, 16 pages, 643560 bytes)
 - **PDF Presentation Stamp:** `AIRR.SCIENCE  ·  ARR-2026-37B8R0QTA894GTFF v2  [Mathematical Physics]  6 Dec 2026` (14.5pt bold serif left-margin vertical stamp)
 
 ## 1. Standalone Lean 4.36.0 Formalization
